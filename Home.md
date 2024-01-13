@@ -13,7 +13,7 @@ The Cycle Time is calculated as follows:
 The "+1" comes from the fact that we assume a cycle time of 1 day when an item is started and closed on the same day. That means the minimum Cycle Time is 1.
 Items that are not yet closed (no Closing Date) don't have a Cycle Time and will not be shown in this Chart.
 
-The chart also includes four different percentile lines: 50, 70, 85, and 95. They indicate how many items were closed in x days or less.
+The chart also includes four different percentile lines. By default 50, 70, 85, and 95, but you can configure them to your liking. They indicate how many items were closed in x days or less.
 
 ### Example
 ![CycleTime](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/7f1ac8f0-a6bf-4eae-9506-a8a218ff2328)
@@ -52,7 +52,7 @@ In the above example, you can spot that there are not many periods of days where
 And while there are some "outliers" where 4 or 5 items were closed on the same day, it seems that the work is flowing through rather steadily in this team.
 
 ## Work In Process Run Chart
-This chart shows the total amount of Work In Progress over the specified history. On the X-Axis you can see each day, while on the Y-Axis you can see the WIP total for that day. On [Kanban Practice](https://kanbanguides.org/english/) is to "Controlling Work In Progress" and this chart helps you to spot outliers. Are we steadily increasing or decreasing WIP? It allows us to take action if we spot this, for example by saying that we don't start anything new until we're under a certain Threshold.
+This chart shows the total amount of Work In Progress over the specified history. On the X-Axis you can see each day, while on the Y-Axis you can see the WIP total for that day. One [Kanban Practice](https://kanbanguides.org/english/) is to "Controlling Work In Progress" and this chart helps you to spot outliers. Are we steadily increasing or decreasing WIP? It allows us to take action if we spot this, for example by saying that we don't start anything new until we're under a certain Threshold.
 
 An item counts to the WIP if it's started but not closed, meaning it has a Started but no Closing Date.
 
@@ -61,3 +61,15 @@ An item counts to the WIP if it's started but not closed, meaning it has a Start
 ![WorkInProgressRunChart](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/dbc6848d-21f7-41b8-b578-43db3c83ef2f)
 
 In the above example, you can see that around the start of December, the WIP increased a lot, before slowly decreasing again. 
+
+## Started vs. Finished Chart
+This chart shows the total amount of items closed and finished per week. On the X-Axis you can see each week, while on the Y-Axis you can see the number of items closed for this week.
+
+One assumption of [Little's Law](https://www.55degrees.se/post/littles-law-assumptions) is that "Average arrival rate equals average departure rate". This means we should not start more than we finish (as we otherwise will continuously increase WIP). But also that we don't finish more than we start (as otherwise we eventually starve the process).
+
+This chart helps to visualize how much we start and finish weekly.
+
+### Example
+![StartedVsFinished](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/487046e9-437e-4c45-b9a1-888af0075efc)
+
+In the above example, you can see that in the beginning more was started than finished for a couple of weeks, increasing WIP. This chart helps you take action if you spot trends like those, for example by triggering a discussion on what's going on and why this might be the case. Are you batch-starting many things and closing everything at the end (as often seen with Scrum teams) instead of focusing on the flow of work? This chart gives a good visual indication of such behaviour and support you and your team taking action.
