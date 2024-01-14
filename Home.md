@@ -2,9 +2,11 @@ Welcome to the FlowMetricsCSV wiki!
 
 Here you find all the relevant information on how to use the visuals created with the script!
 
+As an input, you'll need a CSV file that contains the "started date" and the "closed date" of your work items. You can find how-to's on how to create those CSV's for some work tracking systems in the [wiki of the sister project MonteCarloCSV](https://github.com/LetPeopleWork/MonteCarloCSV/wiki). The only difference is that you need two dates (start and close) for the flow metrics instead of just the close date that is needed for MonteCarlo.
+
 Following you find a list of charts that will be created by the tool and how you can use them.
 
-Whether you are a Scrum Team or not, this [blogpost](https://medium.com/serious-scrum/using-flow-metrics-in-your-sprint-events-a19450c574d8?source=friends_link&sk=5f6da1ca084a6565b7b1bd200b60b227) will also share some details on how to use some of the charts you can create with the tool.
+Whether you are a Scrum Team or not, this [blog post](https://medium.com/serious-scrum/using-flow-metrics-in-your-sprint-events-a19450c574d8?source=friends_link&sk=5f6da1ca084a6565b7b1bd200b60b227) will also share some details on how to use some of the charts you can create with the tool.
 
 ## Cycle Time Scatterplot
 This chart plots the Cycle Time for each item in the selected history. On the X-Axis you can see the _Closed Date_ of each item, while the Y-Axis is the Cycle Time of the specific item.
