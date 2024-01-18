@@ -77,3 +77,13 @@ This chart helps to visualize how much we start and finish weekly.
 ![StartedVsFinished](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/487046e9-437e-4c45-b9a1-888af0075efc)
 
 In the above example, you can see that in the beginning more was started than finished for a couple of weeks, increasing WIP. This chart helps you take action if you spot trends like those, for example by triggering a discussion on what's going on and why this might be the case. Are you batch-starting many things and closing everything at the end (as often seen with Scrum teams) instead of focusing on the flow of work? This chart gives a good visual indication of such behaviour and support you and your team taking action.
+
+## Estimation vs. Cycle Time Scatterplot
+Sometimes it can be useful to compare estimates with how long items took. In many cases I used this to show that Story Points (or other estimations for that matter) won't help you a whole lot, as the the estimates and cycle-time don't correlate much. I can recommend reading Nick Browns three-part blog post series: [Story Pointless](https://medium.com/nationwide-technology/story-pointless-part-1-of-3-a8fc3941691d) to learn more.
+
+### Example
+![EstimationVsCycleTime](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/2392c923-208a-4f06-8783-f1aa6ad18dea)
+
+In the above chart, you can see the cycle-time on the y-axis and the estimates on the x-axis. One would assume that there is some kind of correlation, so in general, a higher estimate would mean things take longer. Reality often looks more like the example above. Actual time to complete items seems to not have any relation to the estimates. A good example of this is items that were estimated with a 5: They range from 2 days to 27 days.
+
+Goal of this chart is to support you to make such things visible, helping people understand the waste of time estimation often is and spending the time on more meaningful things.
