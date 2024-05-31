@@ -87,3 +87,23 @@ Sometimes it can be useful to compare estimates with how long items took. In man
 In the above chart, you can see the cycle-time on the y-axis and the estimates on the x-axis. One would assume that there is some kind of correlation, so in general, a higher estimate would mean things take longer. Reality often looks more like the example above. Actual time to complete items seems to not have any relation to the estimates. A good example of this is items that were estimated with a 5: They range from 2 days to 27 days.
 
 Goal of this chart is to support you to make such things visible, helping people understand the waste of time estimation often is and spending the time on more meaningful things.
+
+## Process Behaviour Charts (PBCs)
+Process Behaviour Charts help to see how predictable your process is and whether your data shows "regular variability" or indicates a signal that should be acted up. You can read up more about PBCs in the following resources:
+- [Objectively measuring “predictability”](https://medium.com/asos-techblog/objectively-measuring-predictability-469c654fdbcb)
+- [Process Behaviour Charts - An Introduction](https://demingalliance.org/resources/articles/process-behaviour-charts-an-introduction)
+- [Actionable Agile Metrics for Predictability: Advanced Topics](https://www.goodreads.com/book/show/209566791-actionable-agile-metrics-for-predictability)
+
+FlowMetricsCSV allows to generate the process behaviour charts for Cycle Time, Throughput, Work in Progress, and Total Work Item Age.
+
+### Examples
+Following are example charts for all four measures.
+
+![Throughput_PBC](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/1919f324-6493-49d3-8d7e-03aab45ea708)
+![WorkInProgress_PBC](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/11cb3d98-c3f9-4666-9abc-dd473a8b47ee)
+![CycleTime_PBC](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/988a8957-14b7-4732-bb02-52122751cc30)
+![WorkItemAge_PBC](https://github.com/LetPeopleWork/FlowMetricsCSV/assets/5486874/b052dbca-339f-40a3-a38f-de14f212dec4)
+
+You want to look for occurrences where data points are above the upper natural process limit or below the lower natural process limit. If you operate "in between" those two lines, your process can be considered predictable.
+
+For example if you keep your throughput in between the upper and lower natural process limit, you can expect that a [Monte Carlo Simulation](https://github.com/LetPeopleWork/MonteCarloCSV) will provide decent results.
